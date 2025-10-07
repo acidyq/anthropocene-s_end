@@ -1,0 +1,13 @@
+.game {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg-dark);
+}
+
+.game-main {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
