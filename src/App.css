@@ -1,0 +1,66 @@
+:root {
+  --color-bg-dark: #0a0e12;
+  --color-bg-medium: #1a1f26;
+  --color-bg-light: #2a3038;
+  --color-border: #3a4048;
+  --color-text-primary: #e8eaed;
+  --color-text-secondary: #9aa0a6;
+  --color-accent-cold: #4a9eff;
+  --color-accent-warm: #ff6b4a;
+  --color-danger: #ff4444;
+  --color-warning: #ffaa44;
+  --color-success: #44ff88;
+  --font-mono: 'Courier New', monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-mono);
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-primary);
+  overflow: hidden;
+}
+
+.app {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  background-color: var(--color-bg-light);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  transition: all 0.2s;
+}
+
+button:hover {
+  background-color: var(--color-border);
+  border-color: var(--color-accent-cold);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+input, select {
+  background-color: var(--color-bg-medium);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  padding: 0.5rem;
+  font-family: var(--font-mono);
+}
+
+input:focus, select:focus {
+  outline: 1px solid var(--color-accent-cold);
+}
